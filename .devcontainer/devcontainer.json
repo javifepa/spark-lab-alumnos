@@ -1,0 +1,17 @@
+{
+  "name": "PySpark Lab",
+  "image": "jupyter/pyspark-notebook:latest",
+  "overrideCommand": false,
+  "forwardPorts": [8888, 4040],
+  "portsAttributes": {
+    "8888": {
+      "label": "Jupyter Notebook",
+      "onAutoForward": "openBrowser"
+    },
+    "4040": {
+      "label": "Spark UI",
+      "onAutoForward": "notify"
+    }
+  },
+  "postStartCommand": "echo 'Entorno listo. Abre el puerto 8888 para Jupyter y el 4040 para el Spark UI (aparece en cuanto ejecutes una celda con Spark).'"
+}
