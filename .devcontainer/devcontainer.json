@@ -3,7 +3,7 @@
   "image": "quay.io/jupyter/pyspark-notebook:latest",
   "overrideCommand": false,
   "forwardPorts": [8888, 4040],
-  "postCreateCommand": "pip install --no-cache-dir pyspark",
+  "postCreateCommand": "pip install --no-cache-dir findspark && mkdir -p ~/.ipython/profile_default/startup && echo 'import findspark; findspark.init()' > ~/.ipython/profile_default/startup/00-findspark.py",
   "customizations": {
     "vscode": {
       "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
