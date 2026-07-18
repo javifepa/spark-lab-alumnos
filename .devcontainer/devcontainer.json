@@ -4,6 +4,11 @@
   "overrideCommand": false,
   "forwardPorts": [8888, 4040],
   "postCreateCommand": "pip install --no-cache-dir pyspark",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
+    }
+  },
   "portsAttributes": {
     "8888": {
       "label": "Jupyter Notebook",
