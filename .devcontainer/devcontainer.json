@@ -1,8 +1,9 @@
 {
   "name": "PySpark Lab",
-  "image": "jupyter/pyspark-notebook:latest",
+  "image": "quay.io/jupyter/pyspark-notebook:latest",
   "overrideCommand": false,
   "forwardPorts": [8888, 4040],
+  "postCreateCommand": "pip install --no-cache-dir pyspark",
   "portsAttributes": {
     "8888": {
       "label": "Jupyter Notebook",
